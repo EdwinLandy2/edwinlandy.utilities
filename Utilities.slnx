@@ -1,0 +1,14 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="Serialization/Serialization.csproj" />
+    <Project Path="Encryption/Encryption.csproj" />
+    <Project Path="CredentialManagement/CredentialManagement.csproj" />
+    <Project Path="AWSHelpers/AWSHelpers.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="SerializationTests/SerializationTests.csproj" />
+    <Project Path="EncryptionTests/EncryptionTests.csproj" />
+    <Project Path="CredentialManagementTests/CredentialManagementTests.csproj" />
+    <Project Path="AWSHelpersTest/AWSHelpersTest.csproj" />
+  </Folder>
+</Solution>

@@ -1,0 +1,7 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <RootNamespace>EdwinLandy.Utilities.Encryption</RootNamespace>
+    <AssemblyName>EdwinLandy.Utilities.Encryption</AssemblyName>
+    <GenerateDocumentationFile>true</GenerateDocumentationFile>
+  </PropertyGroup>
+</Project>
