@@ -8,6 +8,7 @@
     <PackageReference Include="AWSSDK.Core" />
     <PackageReference Include="AWSSDK.IdentityManagement" />
     <PackageReference Include="AWSSDK.S3" />
+    <PackageReference Include="AWSSDK.SecretsManager" />
   </ItemGroup>
   <ItemGroup>
     <InternalsVisibleTo Include="AWSHelpersTest" />
