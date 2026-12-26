@@ -2,6 +2,8 @@
   <PropertyGroup>
     <RootNamespace>EdwinLandy.Utilities.Serialization</RootNamespace>
     <AssemblyName>EdwinLandy.Utilities.Serialization</AssemblyName>
+    <PackageId>EdwinLandy.Utilities.Serialization</PackageId>
+    <Description>Strongly-typed System.Text.Json serialization helpers for streams, files, bytes, UTF-8 strings, and Base64 strings.</Description>
     <GenerateDocumentationFile>true</GenerateDocumentationFile>
   </PropertyGroup>
 </Project>

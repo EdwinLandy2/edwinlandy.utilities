@@ -33,10 +33,7 @@ public static class Json<T>
 
     private static JsonSerializerOptions CreateDefaultOptions()
     {
-        JsonSerializerOptions options = new()
-        {
-            PropertyNameCaseInsensitive = true,
-        };
+        JsonSerializerOptions options = new(JsonSerializerDefaults.Web);
         options.Converters.Add(new JsonStringEnumConverter());
         return options;
     }

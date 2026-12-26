@@ -2,6 +2,8 @@
   <PropertyGroup>
     <RootNamespace>EdwinLandy.Utilities.AWS</RootNamespace>
     <AssemblyName>EdwinLandy.Utilities.AWS</AssemblyName>
+    <PackageId>EdwinLandy.Utilities.AWS</PackageId>
+    <Description>AWS SDK v4 async helpers for S3 transactions, client-side encrypted S3 objects, S3CredentialStore, SecretsManagerCredentialStore, IAM, and EC2 instance profiles.</Description>
     <GenerateDocumentationFile>true</GenerateDocumentationFile>
   </PropertyGroup>
   <ItemGroup>

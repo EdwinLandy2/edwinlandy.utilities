@@ -2,6 +2,8 @@
   <PropertyGroup>
     <RootNamespace>EdwinLandy.Utilities.Encryption</RootNamespace>
     <AssemblyName>EdwinLandy.Utilities.Encryption</AssemblyName>
+    <PackageId>EdwinLandy.Utilities.Encryption</PackageId>
+    <Description>Modern symmetric encryption (AES-256-GCM, AES-256-CBC), PBKDF2 key derivation, password rotation, and cryptographic PRNG utilities.</Description>
     <GenerateDocumentationFile>true</GenerateDocumentationFile>
   </PropertyGroup>
 </Project>

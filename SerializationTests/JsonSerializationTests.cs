@@ -47,6 +47,7 @@ public sealed class JsonSerializationTests
         string base64 = Json<SamplePayload>.GetBase64String(expected);
         SamplePayload fromBase64 = Json<SamplePayload>.FromBase64String(base64);
 
+        Assert.Contains("\"name\":", utf8);
         Assert.Contains("\"Rotated\"", utf8);
         AssertPayloadsEqual(expected, fromBytes);
         AssertPayloadsEqual(expected, fromUtf8);
