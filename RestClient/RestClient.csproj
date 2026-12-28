@@ -1,0 +1,12 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <RootNamespace>EdwinLandy.Utilities.RestClient</RootNamespace>
+    <AssemblyName>EdwinLandy.Utilities.RestClient</AssemblyName>
+    <PackageId>EdwinLandy.Utilities.RestClient</PackageId>
+    <Description>Extensible REST API wrapper built on HttpClient (RestHttpClientBase), RestRequestBase&lt;TData&gt;, RestResultBase&lt;TData&gt;, JsonRestRequest&lt;TData&gt;, JsonRestResult&lt;TData&gt;, and EdwinLandy.Utilities.Serialization.</Description>
+    <GenerateDocumentationFile>true</GenerateDocumentationFile>
+  </PropertyGroup>
+  <ItemGroup>
+    <ProjectReference Include="..\Serialization\Serialization.csproj" />
+  </ItemGroup>
+</Project>
